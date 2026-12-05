@@ -1,0 +1,82 @@
+{
+ "schemaVersion": 1,
+ "dataVersion": "36d2479f06df9223",
+ "generatedAt": "2026-12-05T18:51:32.621Z",
+ "timezone": "America/New_York",
+ "allergyNotice": "BU Dining warns that ingredient substitutions, formulation changes and kitchen cross-contact can occur, and no menu item is guaranteed allergen-free. If you have a food allergy, talk with BU Dining staff before eating.",
+ "freshness": {
+  "basis": "refresh_run_start",
+  "basisAt": "2026-11-15T17:18:18+00:00",
+  "checkedAt": "2026-11-15T17:20:30.413380+00:00",
+  "validatorStatus": "fresh",
+  "maxAgeHours": 24,
+  "expiryHours": 48,
+  "requestedDates": [
+   "2026-11-15",
+   "2026-11-16",
+   "2026-11-17",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-21"
+  ],
+  "availableDates": [
+   "2026-11-15",
+   "2026-11-16",
+   "2026-11-17",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-21"
+  ],
+  "missingDates": [],
+  "warnings": [],
+  "errors": []
+ },
+ "halls": [
+  {
+   "id": "west",
+   "name": "West Campus",
+   "source": "bu-html",
+   "sourceUrl": "https://www.bu.edu/dining/location/west/",
+   "status": "failed",
+   "lastAttemptAt": "2026-12-05T18:51:32.621Z",
+   "lastSuccessfulFetchAt": null,
+   "note": "No menu could be collected yet.",
+   "dates": []
+  },
+  {
+   "id": "warren",
+   "name": "Warren Towers",
+   "source": "bu-html",
+   "sourceUrl": "https://www.bu.edu/dining/location/warren/",
+   "status": "failed",
+   "lastAttemptAt": "2026-12-05T18:51:32.621Z",
+   "lastSuccessfulFetchAt": null,
+   "note": "No menu could be collected yet.",
+   "dates": []
+  },
+  {
+   "id": "marciano",
+   "name": "Marciano Commons",
+   "source": "bu-html",
+   "sourceUrl": "https://www.bu.edu/dining/location/marciano/",
+   "status": "failed",
+   "lastAttemptAt": "2026-12-05T18:51:32.621Z",
+   "lastSuccessfulFetchAt": null,
+   "note": "No menu could be collected yet.",
+   "dates": []
+  },
+  {
+   "id": "fenway",
+   "name": "The Fenway Dining Hall",
+   "source": "sodexo-api",
+   "sourceUrl": "https://bufenway.sodexomyway.com/en-us/locations/the-fenway-dining-hall",
+   "status": "not_configured",
+   "lastAttemptAt": "2026-11-07T22:11:40.055Z",
+   "lastSuccessfulFetchAt": null,
+   "note": "The Fenway menu feed is not connected yet (no API key configured for the collector).",
+   "dates": []
+  }
+ ]
+}
