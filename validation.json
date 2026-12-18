@@ -1,0 +1,162 @@
+{
+  "run_id": "2026-12-18_162438333864_2e2305b9",
+  "checked_at_utc": "2026-12-18T16:25:29.860305+00:00",
+  "status": "failed",
+  "failed_checks": [
+    "West Campus",
+    "Warren Towers",
+    "Marciano Commons"
+  ],
+  "halls": {
+    "West Campus": {
+      "dining_hall": "West Campus",
+      "source_url": "https://www.bu.edu/dining/location/west/",
+      "items_seen": 110,
+      "valid_records": 110,
+      "invalid_records": 0,
+      "extraction_failures": [],
+      "items_without_nutrition_wrapper": 3,
+      "records_with_complete_core_nutrients": 107,
+      "missing_field_counts": {
+        "allergens": 79,
+        "calcium_dv": 3,
+        "calories": 3,
+        "carbohydrates_g": 3,
+        "cholesterol_mg": 3,
+        "fiber_g": 3,
+        "ingredients": 3,
+        "iron_dv": 3,
+        "potassium_dv": 3,
+        "protein_g": 3,
+        "saturated_fat_g": 3,
+        "serving_size": 4,
+        "sodium_mg": 3,
+        "sugars_g": 3,
+        "total_fat_g": 3,
+        "trans_fat_g": 3,
+        "vitamin_d_dv": 3
+      },
+      "allergen_status_counts": {
+        "allergens_listed": 31,
+        "empty_allergen_list": 71,
+        "explicitly_unavailable": 5,
+        "missing_nutrition_wrapper": 3
+      },
+      "dates": [
+        "2026-12-18"
+      ],
+      "occurrences_by_date_meal": {
+        "2026-12-18 | Breakfast": 31,
+        "2026-12-18 | Dinner": 42,
+        "2026-12-18 | Lunch": 37
+      },
+      "errors": [
+        "Expected 7 menu dates; found 1"
+      ],
+      "warnings": [
+        "3 records have unknown calories; values retained as null",
+        "79 records have unknown allergens; values retained as null"
+      ]
+    },
+    "Warren Towers": {
+      "dining_hall": "Warren Towers",
+      "source_url": "https://www.bu.edu/dining/location/warren/",
+      "items_seen": 76,
+      "valid_records": 76,
+      "invalid_records": 0,
+      "extraction_failures": [],
+      "items_without_nutrition_wrapper": 6,
+      "records_with_complete_core_nutrients": 70,
+      "missing_field_counts": {
+        "allergens": 34,
+        "calcium_dv": 6,
+        "calories": 6,
+        "carbohydrates_g": 6,
+        "cholesterol_mg": 6,
+        "fiber_g": 6,
+        "ingredients": 6,
+        "iron_dv": 6,
+        "potassium_dv": 6,
+        "protein_g": 6,
+        "saturated_fat_g": 6,
+        "serving_size": 7,
+        "sodium_mg": 6,
+        "sugars_g": 6,
+        "total_fat_g": 6,
+        "trans_fat_g": 6,
+        "vitamin_d_dv": 6
+      },
+      "allergen_status_counts": {
+        "allergens_listed": 42,
+        "empty_allergen_list": 26,
+        "explicitly_unavailable": 2,
+        "missing_nutrition_wrapper": 6
+      },
+      "dates": [
+        "2026-12-18"
+      ],
+      "occurrences_by_date_meal": {
+        "2026-12-18 | Breakfast": 12,
+        "2026-12-18 | Dinner": 32,
+        "2026-12-18 | Lunch": 32
+      },
+      "errors": [
+        "Expected 7 menu dates; found 1"
+      ],
+      "warnings": [
+        "6 records have unknown calories; values retained as null",
+        "34 records have unknown allergens; values retained as null"
+      ]
+    },
+    "Marciano Commons": {
+      "dining_hall": "Marciano Commons",
+      "source_url": "https://www.bu.edu/dining/location/marciano/",
+      "items_seen": 56,
+      "valid_records": 56,
+      "invalid_records": 0,
+      "extraction_failures": [],
+      "items_without_nutrition_wrapper": 6,
+      "records_with_complete_core_nutrients": 50,
+      "missing_field_counts": {
+        "allergens": 22,
+        "calcium_dv": 6,
+        "calories": 6,
+        "carbohydrates_g": 6,
+        "cholesterol_mg": 6,
+        "fiber_g": 6,
+        "ingredients": 6,
+        "iron_dv": 6,
+        "potassium_dv": 6,
+        "protein_g": 6,
+        "saturated_fat_g": 6,
+        "serving_size": 6,
+        "sodium_mg": 6,
+        "sugars_g": 6,
+        "total_fat_g": 6,
+        "trans_fat_g": 6,
+        "vitamin_d_dv": 6
+      },
+      "allergen_status_counts": {
+        "allergens_listed": 34,
+        "empty_allergen_list": 13,
+        "explicitly_unavailable": 3,
+        "missing_nutrition_wrapper": 6
+      },
+      "dates": [
+        "2026-12-18"
+      ],
+      "occurrences_by_date_meal": {
+        "2026-12-18 | Breakfast": 15,
+        "2026-12-18 | Dinner": 20,
+        "2026-12-18 | Lunch": 21
+      },
+      "errors": [
+        "Expected 7 menu dates; found 1"
+      ],
+      "warnings": [
+        "6 records have unknown calories; values retained as null",
+        "22 records have unknown allergens; values retained as null"
+      ]
+    }
+  }
+}
