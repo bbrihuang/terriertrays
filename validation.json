@@ -1,0 +1,72 @@
+{
+  "run_id": "2026-12-26_163218192422_87c4d4cb",
+  "checked_at_utc": "2026-12-26T16:33:05.883985+00:00",
+  "status": "failed",
+  "failed_checks": [
+    "West Campus",
+    "Warren Towers",
+    "Marciano Commons"
+  ],
+  "halls": {
+    "West Campus": {
+      "dining_hall": "West Campus",
+      "source_url": "https://www.bu.edu/dining/location/west/",
+      "items_seen": 0,
+      "valid_records": 0,
+      "invalid_records": 0,
+      "extraction_failures": [],
+      "items_without_nutrition_wrapper": 0,
+      "records_with_complete_core_nutrients": 0,
+      "missing_field_counts": {},
+      "allergen_status_counts": {},
+      "dates": [],
+      "occurrences_by_date_meal": {},
+      "errors": [
+        "No recognizable food items",
+        "Expected 7 menu dates; found 0",
+        "No food has complete core nutritional values"
+      ],
+      "warnings": []
+    },
+    "Warren Towers": {
+      "dining_hall": "Warren Towers",
+      "source_url": "https://www.bu.edu/dining/location/warren/",
+      "items_seen": 0,
+      "valid_records": 0,
+      "invalid_records": 0,
+      "extraction_failures": [],
+      "items_without_nutrition_wrapper": 0,
+      "records_with_complete_core_nutrients": 0,
+      "missing_field_counts": {},
+      "allergen_status_counts": {},
+      "dates": [],
+      "occurrences_by_date_meal": {},
+      "errors": [
+        "No recognizable food items",
+        "Expected 7 menu dates; found 0",
+        "No food has complete core nutritional values"
+      ],
+      "warnings": []
+    },
+    "Marciano Commons": {
+      "dining_hall": "Marciano Commons",
+      "source_url": "https://www.bu.edu/dining/location/marciano/",
+      "items_seen": 0,
+      "valid_records": 0,
+      "invalid_records": 0,
+      "extraction_failures": [],
+      "items_without_nutrition_wrapper": 0,
+      "records_with_complete_core_nutrients": 0,
+      "missing_field_counts": {},
+      "allergen_status_counts": {},
+      "dates": [],
+      "occurrences_by_date_meal": {},
+      "errors": [
+        "No recognizable food items",
+        "Expected 7 menu dates; found 0",
+        "No food has complete core nutritional values"
+      ],
+      "warnings": []
+    }
+  }
+}
